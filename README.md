@@ -12,7 +12,7 @@ Sou estudante de Ciência da Computação na **PUCPR**, movido pelo aprendizado 
 - 💻 **Foco Acadêmico & Prático:** Experiência no desenvolvimento com C, Python, Java e modelagem/estruturação de bancos de dados.
 - 🛠️ **Suporte & Hardware:** Atuação prática em diagnóstico, manutenção e atendimento técnico na Clínica de TIC (PUCPR).
 - 🌱 **Inovação & Empreendedorismo:** Participante do PIBEP 2026 com o protótipo *OrganizaEstoque IA*.
-- 🤝 **Voluntariado & Comunidade:** Ensino de inglês no *Projeto Thank You* e condução de oficinas comunitárias na *Semana Mundial do Brincar*.
+
 
 ---
 
@@ -24,12 +24,12 @@ Sou estudante de Ciência da Computação na **PUCPR**, movido pelo aprendizado 
 ![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 
+
 ### **Outras Ferramentas & Competências**
 - **Desenvolvimento & Ferramentas:** Git · GitHub · Processing · Construct 3
 - **Modelagem & Suporte:** Modelagem de Bancos de Dados · Manutenção de Hardware
 
 ---
-
 ## 💻 Projetos em Destaque
 
 | Projeto | Tecnologias | Descrição |
@@ -37,7 +37,8 @@ Sou estudante de Ciência da Computação na **PUCPR**, movido pelo aprendizado 
 | 🧬 **[Gen-X](#)** | Banco de Dados, Web | Projeto de extensão focado na modelagem e integração de BD. Calcula o score de risco da *Síndrome do X Frágil* para suporte ao encaminhamento de exames moleculares. |
 | 🥗 **[Sistema de Análise Nutricional](#)** | C, Bubble Sort | Aplicação em C para organização de listas e geração de relatórios de análise nutricional por categoria. |
 | 🪙 **[Máquina de Vendas](#)** | Python | Algoritmo para cálculo automatizado de troco em cédulas e moedas com validação de entradas. |
-| 🎮 **[Rage Fruits](#)** | Construct 3 | Jogo publicado para navegador, atuando na física de inimigos, gameplay e game design. |
+| 🏭 **[Sistema de Produção](#)** | C++ | Sistema desenvolvido em C++ para gerenciamento e controle de processos de produção. |
+| 📚 **[Exercícios de Estrutura de Dados](#)** | Java | Repositório de exercícios práticos envolvendo estruturas de dados, implementação de algoritmos e resolução de problemas utilizando Java. |
 
 ---
 
