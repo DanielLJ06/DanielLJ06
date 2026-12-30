@@ -7,12 +7,11 @@
 
 ## 🚀 Sobre Mim
 
-Sou estudante de Ciência da Computação na **PUCPR**, movido pelo aprendizado prático: **aprendo criando projetos** e transformando ideias em soluções úteis e funcionais. 
+Sou estudante de Ciência da Computação na **PUCPR**, movido pelo aprendizado prático: **aprendo criando projetos** e transformando ideias em soluções úteis e funcionais.
 
 - 💻 **Foco Acadêmico & Prático:** Experiência no desenvolvimento com C, Python, Java e modelagem/estruturação de bancos de dados.
 - 🛠️ **Suporte & Hardware:** Atuação prática em diagnóstico, manutenção e atendimento técnico na Clínica de TIC (PUCPR).
 - 🌱 **Inovação & Empreendedorismo:** Participante do PIBEP 2026 com o protótipo *OrganizaEstoque IA*.
-
 
 ---
 
@@ -24,21 +23,21 @@ Sou estudante de Ciência da Computação na **PUCPR**, movido pelo aprendizado 
 ![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 
-
 ### **Outras Ferramentas & Competências**
 - **Desenvolvimento & Ferramentas:** Git · GitHub · Processing · Construct 3
 - **Modelagem & Suporte:** Modelagem de Bancos de Dados · Manutenção de Hardware
 
 ---
+
 ## 💻 Projetos em Destaque
 
 | Projeto | Tecnologias | Descrição |
 | :--- | :--- | :--- |
-| 🧬 **[Gen-X](#)** | Banco de Dados, Web | Projeto de extensão focado na modelagem e integração de BD. Calcula o score de risco da *Síndrome do X Frágil* para suporte ao encaminhamento de exames moleculares. |
-| 🥗 **[Sistema de Análise Nutricional](#)** | C, Bubble Sort | Aplicação em C para organização de listas e geração de relatórios de análise nutricional por categoria. |
-| 🪙 **[Máquina de Vendas](#)** | Python | Algoritmo para cálculo automatizado de troco em cédulas e moedas com validação de entradas. |
-| 🏭 **[Sistema de Produção](#)** | C++ | Sistema desenvolvido em C++ para gerenciamento e controle de processos de produção. |
-| 📚 **[Exercícios de Estrutura de Dados](#)** | Java | Repositório de exercícios práticos envolvendo estruturas de dados, implementação de algoritmos e resolução de problemas utilizando Java. |
+| 🧬 **[Gen-X](https://github.com/isa991/gen-X)** | Banco de Dados, Web | Projeto de extensão focado na modelagem e integração de BD. Calcula o score de risco da *Síndrome do X Frágil* para suporte ao encaminhamento de exames moleculares. |
+| 🥗 **[Sistema de Análise Nutricional](https://github.com/DanielLJ06/TrabalhodeAlimentos)** | C, Bubble Sort | Aplicação em C para organização de listas e geração de relatórios de análise nutricional por categoria. |
+| 🪙 **[Máquina de Vendas](https://github.com/SUGURU-Get0U/RAs_python/tree/main/VendingMachine)** | Python | Algoritmo para cálculo automatizado de troco em cédulas e moedas com validação de entradas. |
+| 🏭 **[Sistema de Produção](https://github.com/DanielLJ06/Sistema-basico-de-suporte-em-C-)** | C++ | Sistema desenvolvido em C++ para gerenciamento e controle de processos de produção. |
+| 📚 **[Exercícios de Estrutura de Dados](https://github.com/DanielLJ06/estruturas-de-dados-java)** | Java | Repositório de exercícios práticos envolvendo estruturas de dados, implementação de algoritmos e resolução de problemas utilizando Java. |
 
 ---
 
